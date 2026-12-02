@@ -455,7 +455,6 @@ pip install numpy scipy
 | `قواعد_قاصد_nothide` | `numpy.f2py.rules.isintent_nothide` | دالة |
 | `قواعد_قاصد_overwrite` | `numpy.f2py.rules.isintent_overwrite` | دالة |
 | `قواعد_قاصد_أخف` | `numpy.f2py.rules.isintent_hide` | دالة |
-| `قواعد_قاصد_المكان` | `numpy.f2py.rules.isintent_inplace` | دالة |
 | `قواعد_قاصد_خارج` | `numpy.f2py.rules.isintent_out` | دالة |
 | `قواعد_قاصد_نداء` | `numpy.f2py.rules.isintent_callback` | دالة |
 | `قواعد_قاصد_نسخ` | `numpy.f2py.rules.isintent_copy` | دالة |
